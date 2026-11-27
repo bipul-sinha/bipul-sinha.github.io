@@ -140,6 +140,16 @@
    "toHighlight": 1
   },
   {
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "But Musk was making a calculated bet. He knew that building frontier AI models required three ingredients, each in obscenely large amounts.",
+   "score": 0.684,
+   "toHighlight": 13
+  },
+  {
    "title": "Chip War",
    "slug": "chip-war",
    "author": "Chris Miller",
@@ -148,16 +158,6 @@
    "quote": "In 2006, realizing that high-speed parallel computations could be used for purposes besides computer graphics, Nvidia released CUDA, software that lets GPUs be programmed in a standard programming language, without any reference to…",
    "score": 0.671,
    "toHighlight": 9
-  },
-  {
-   "title": "7 Powers",
-   "slug": "7-powers",
-   "author": "Hamilton Helmer",
-   "cover": "covers/7-powers.jpg",
-   "color": "#6B4C9A",
-   "quote": "As a value investor, I consider Warren Buffett one of my heroes. I previously mentioned his insight that good managers can rarely reverse the course of a bad business, i.e. one without Power.",
-   "score": 0.66,
-   "toHighlight": 17
   }
  ],
  "The Not-To-Do List": [
@@ -2352,14 +2352,14 @@
    "toHighlight": 19
   },
   {
-   "title": "Guns, Germs and Steel",
-   "slug": "guns-germs-and-steel",
-   "author": "Jared Diamond",
-   "cover": "covers/guns-germs-and-steel.jpg",
-   "color": "#4A3B6B",
-   "quote": "Human history at last took off around 50,000 years ago, at the time of what I have termed our Great Leap Forward.",
-   "score": 0.678,
-   "toHighlight": 0
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "In 2022, a team of researchers gave a name to this phenomenon: “emergent abilities.” These were skills, like coding and few-shot learning, that appeared unpredictably once a model crossed some invisible threshold of size.",
+   "score": 0.699,
+   "toHighlight": 9
   }
  ],
  "Good Energy": [
@@ -3329,6 +3329,38 @@
    "quote": "People always make more effort to implement a solution when they think it’s theirs. That is simply human nature. That’s why negotiation is often called “the art of letting someone else have your way.”",
    "score": 0.696,
    "toHighlight": 17
+  }
+ ],
+ "The AGI Chronicles": [
+  {
+   "title": "A brief history of intelligence",
+   "slug": "a-brief-history-of-intelligence",
+   "author": "Max Bennett",
+   "cover": "covers/a-brief-history-of-intelligence.jpg",
+   "color": "#8B6B2E",
+   "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
+   "score": 0.699,
+   "toHighlight": 19
+  },
+  {
+   "title": "The Thinking Machine",
+   "slug": "the-thinking-machine",
+   "author": "Stephen Witt",
+   "cover": "covers/the-thinking-machine.jpg",
+   "color": "#7A4B2A",
+   "quote": "“Here is one narrow way to look at human history,” OpenAI CEO Sam Altman wrote in a September 2024 essay.",
+   "score": 0.684,
+   "toHighlight": 11
+  },
+  {
+   "title": "The Cold Start problem",
+   "slug": "the-cold-start-problem",
+   "author": "Andrew Chen",
+   "cover": "covers/the-cold-start-problem.jpg",
+   "color": "#2E4A6B",
+   "quote": "The first lever comes from the Engagement Effect’s ability to raise retention curves by layering on use cases.",
+   "score": 0.661,
+   "toHighlight": 15
   }
  ]
 }
