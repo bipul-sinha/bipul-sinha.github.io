@@ -3343,6 +3343,16 @@
    "toHighlight": 19
   },
   {
+   "title": "Messy Jobs",
+   "slug": "messy-jobs",
+   "author": "Luis Garcino, Jin Li and Yanhui Wu",
+   "cover": "",
+   "color": "#6B4C9A",
+   "quote": "A recent experiment at Procter & Gamble, led by Raffaella Sadun and her coauthors at Harvard Business School, makes this point directly.",
+   "score": 0.703,
+   "toHighlight": 5
+  },
+  {
    "title": "The Thinking Machine",
    "slug": "the-thinking-machine",
    "author": "Stephen Witt",
@@ -3351,16 +3361,38 @@
    "quote": "“Here is one narrow way to look at human history,” OpenAI CEO Sam Altman wrote in a September 2024 essay.",
    "score": 0.684,
    "toHighlight": 11
+  }
+ ],
+ "Messy Jobs": [
+  {
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "Most of Anthropic’s success disasters stemmed from a prescient bet the company had made the previous year to focus on improving Claude’s coding abilities. Coding had a few things going for it.",
+   "score": 0.703,
+   "toHighlight": 18
   },
   {
-   "title": "The Cold Start problem",
-   "slug": "the-cold-start-problem",
-   "author": "Andrew Chen",
-   "cover": "covers/the-cold-start-problem.jpg",
-   "color": "#2E4A6B",
-   "quote": "The first lever comes from the Engagement Effect’s ability to raise retention curves by layering on use cases.",
-   "score": 0.661,
-   "toHighlight": 15
+   "title": "The innovator's solution",
+   "slug": "the-innovator-s-solution",
+   "author": "Clay Christensen",
+   "cover": "covers/the-innovator-s-solution.jpg",
+   "color": "#7A2E4A",
+   "quote": "Disruption has a paralyzing effect on industry leaders. With resource allocation processes designed and perfected to support sustaining innovations, they are constitutionally unable to respond.",
+   "score": 0.69,
+   "toHighlight": 0
+  },
+  {
+   "title": "Crossing the chasm",
+   "slug": "crossing-the-chasm",
+   "author": "Geoffrey Moore",
+   "cover": "covers/crossing-the-chasm.jpg",
+   "color": "#2E6B6B",
+   "quote": "If the project is a success, the visionaries take all the credit, while the pragmatists get stuck trying to maintain a system that is so “state-of-the-art” no one is quite sure how to keep it working.",
+   "score": 0.67,
+   "toHighlight": 6
   }
  ]
 }
