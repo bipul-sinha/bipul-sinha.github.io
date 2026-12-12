@@ -2332,6 +2332,16 @@
  ],
  "A brief history of intelligence": [
   {
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
+   "color": "#8B6B2E",
+   "quote": "In Toronto, Hinton would say of deep neural networks, “This is how the brain works.” In Alberta, Richard Sutton, the luminary of reinforcement learning, would say of RL agents, “This is how the mind works.” The reinforcement learners loved…",
+   "score": 0.719,
+   "toHighlight": 2
+  },
+  {
    "title": "The Selfish Gene",
    "slug": "the-selfish-gene",
    "author": "Richard Dawkins",
@@ -2350,16 +2360,6 @@
    "quote": "In 1990, writing about the Human Genome Project, the worm geneticist John Sulston wondered about the philosophical quandary raised by an intelligent organism that has “learned to read its own instructions.” But an infinitely deeper…",
    "score": 0.7,
    "toHighlight": 19
-  },
-  {
-   "title": "The AGI Chronicles",
-   "slug": "the-agi-chronicles",
-   "author": "Kevin Roose",
-   "cover": "covers/the-agi-chronicles.jpg",
-   "color": "#3A5C8B",
-   "quote": "In 2022, a team of researchers gave a name to this phenomenon: “emergent abilities.” These were skills, like coding and few-shot learning, that appeared unpredictably once a model crossed some invisible threshold of size.",
-   "score": 0.699,
-   "toHighlight": 9
   }
  ],
  "Good Energy": [
@@ -3333,6 +3333,16 @@
  ],
  "The AGI Chronicles": [
   {
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
+   "color": "#8B6B2E",
+   "quote": "I recalled that DeepMind’s business plan had referred, perhaps fatefully, to “the mistaken yet highly influential…notion that language is intelligence expressed.” The way Hassabis saw things, language was merely a system of symbols,…",
+   "score": 0.731,
+   "toHighlight": 8
+  },
+  {
    "title": "A brief history of intelligence",
    "slug": "a-brief-history-of-intelligence",
    "author": "Max Bennett",
@@ -3351,16 +3361,6 @@
    "quote": "A recent experiment at Procter & Gamble, led by Raffaella Sadun and her coauthors at Harvard Business School, makes this point directly.",
    "score": 0.703,
    "toHighlight": 5
-  },
-  {
-   "title": "The Thinking Machine",
-   "slug": "the-thinking-machine",
-   "author": "Stephen Witt",
-   "cover": "covers/the-thinking-machine.jpg",
-   "color": "#7A4B2A",
-   "quote": "“Here is one narrow way to look at human history,” OpenAI CEO Sam Altman wrote in a September 2024 essay.",
-   "score": 0.684,
-   "toHighlight": 11
   }
  ],
  "Messy Jobs": [
@@ -3385,14 +3385,78 @@
    "toHighlight": 0
   },
   {
-   "title": "Crossing the chasm",
-   "slug": "crossing-the-chasm",
-   "author": "Geoffrey Moore",
-   "cover": "covers/crossing-the-chasm.jpg",
-   "color": "#2E6B6B",
-   "quote": "If the project is a success, the visionaries take all the credit, while the pragmatists get stuck trying to maintain a system that is so “state-of-the-art” no one is quite sure how to keep it working.",
-   "score": 0.67,
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
+   "color": "#8B6B2E",
+   "quote": "AI experts had long recognized that tasks that humans perform instantly and unthinkingly, such as recognizing an image, are hard to program, because humans are not conscious of the steps taken to accomplish them: This is known as Moravec’s…",
+   "score": 0.68,
    "toHighlight": 6
+  }
+ ],
+ "The infinity machine": [
+  {
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
+   "color": "#8B6B2E",
+   "quote": "Hassabis had rejected symbolic programming because it failed a basic test: It was not how human intelligence operated.",
+   "score": 0.749,
+   "toHighlight": 0
+  },
+  {
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "In 2024, the AI researcher Andrej Karpathy used the term jagged intelligence to describe the capabilities of today’s systems. What he meant was that AI systems could be astonishingly brilliant in some ways and astonishingly dumb in others.",
+   "score": 0.721,
+   "toHighlight": 20
+  },
+  {
+   "title": "A brief history of intelligence",
+   "slug": "a-brief-history-of-intelligence",
+   "author": "Max Bennett",
+   "cover": "covers/a-brief-history-of-intelligence.jpg",
+   "color": "#8B6B2E",
+   "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
+   "score": 0.715,
+   "toHighlight": 19
+  }
+ ],
+ "The Infinity machine": [
+  {
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "They didn’t realize it yet, but DeepMind’s bet on AlphaZero was, in some ways, the philosophical opposite of the bet that Ilya Sutskever, Alec Radford, and the team at OpenAI were making in San Francisco.",
+   "score": 0.731,
+   "toHighlight": 2
+  },
+  {
+   "title": "A brief history of intelligence",
+   "slug": "a-brief-history-of-intelligence",
+   "author": "Max Bennett",
+   "cover": "covers/a-brief-history-of-intelligence.jpg",
+   "color": "#8B6B2E",
+   "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
+   "score": 0.719,
+   "toHighlight": 19
+  },
+  {
+   "title": "The Gene",
+   "slug": "the-gene",
+   "author": "Siddharth Mukherjee",
+   "cover": "covers/the-gene.jpg",
+   "color": "#2E5C45",
+   "quote": "In 1990, writing about the Human Genome Project, the worm geneticist John Sulston wondered about the philosophical quandary raised by an intelligent organism that has “learned to read its own instructions.” But an infinitely deeper…",
+   "score": 0.689,
+   "toHighlight": 19
   }
  ]
 }
