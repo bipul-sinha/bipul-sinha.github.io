@@ -1930,14 +1930,14 @@
    "toHighlight": 10
   },
   {
-   "title": "A brief history of intelligence",
-   "slug": "a-brief-history-of-intelligence",
-   "author": "Max Bennett",
-   "cover": "covers/a-brief-history-of-intelligence.jpg",
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
    "color": "#8B6B2E",
-   "quote": "An analogy to DNA is useful. The true power of DNA is not the products it constructs (hearts, livers, brains) but the process it enables (evolution).",
-   "score": 0.672,
-   "toHighlight": 15
+   "quote": "Hofstadter attacked these questions as a physicist, insisting that human intelligence and computer intelligence are virtually indistinguishable. The human brain, as he explained it, is a purely physical object.",
+   "score": 0.673,
+   "toHighlight": 0
   }
  ],
  "What is life": [
@@ -2338,8 +2338,8 @@
    "cover": "covers/the-infinity-machine.jpg",
    "color": "#8B6B2E",
    "quote": "In Toronto, Hinton would say of deep neural networks, “This is how the brain works.” In Alberta, Richard Sutton, the luminary of reinforcement learning, would say of RL agents, “This is how the mind works.” The reinforcement learners loved…",
-   "score": 0.719,
-   "toHighlight": 2
+   "score": 0.722,
+   "toHighlight": 5
   },
   {
    "title": "The Selfish Gene",
@@ -3339,8 +3339,8 @@
    "cover": "covers/the-infinity-machine.jpg",
    "color": "#8B6B2E",
    "quote": "I recalled that DeepMind’s business plan had referred, perhaps fatefully, to “the mistaken yet highly influential…notion that language is intelligence expressed.” The way Hassabis saw things, language was merely a system of symbols,…",
-   "score": 0.731,
-   "toHighlight": 8
+   "score": 0.733,
+   "toHighlight": 11
   },
   {
    "title": "A brief history of intelligence",
@@ -3391,40 +3391,8 @@
    "cover": "covers/the-infinity-machine.jpg",
    "color": "#8B6B2E",
    "quote": "AI experts had long recognized that tasks that humans perform instantly and unthinkingly, such as recognizing an image, are hard to program, because humans are not conscious of the steps taken to accomplish them: This is known as Moravec’s…",
-   "score": 0.68,
-   "toHighlight": 6
-  }
- ],
- "The infinity machine": [
-  {
-   "title": "The Infinity machine",
-   "slug": "the-infinity-machine",
-   "author": "Sebastian Mallaby",
-   "cover": "covers/the-infinity-machine.jpg",
-   "color": "#8B6B2E",
-   "quote": "Hassabis had rejected symbolic programming because it failed a basic test: It was not how human intelligence operated.",
-   "score": 0.749,
-   "toHighlight": 0
-  },
-  {
-   "title": "The AGI Chronicles",
-   "slug": "the-agi-chronicles",
-   "author": "Kevin Roose",
-   "cover": "covers/the-agi-chronicles.jpg",
-   "color": "#3A5C8B",
-   "quote": "In 2024, the AI researcher Andrej Karpathy used the term jagged intelligence to describe the capabilities of today’s systems. What he meant was that AI systems could be astonishingly brilliant in some ways and astonishingly dumb in others.",
-   "score": 0.721,
-   "toHighlight": 20
-  },
-  {
-   "title": "A brief history of intelligence",
-   "slug": "a-brief-history-of-intelligence",
-   "author": "Max Bennett",
-   "cover": "covers/a-brief-history-of-intelligence.jpg",
-   "color": "#8B6B2E",
-   "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
-   "score": 0.715,
-   "toHighlight": 19
+   "score": 0.682,
+   "toHighlight": 9
   }
  ],
  "The Infinity machine": [
@@ -3435,7 +3403,7 @@
    "cover": "covers/the-agi-chronicles.jpg",
    "color": "#3A5C8B",
    "quote": "They didn’t realize it yet, but DeepMind’s bet on AlphaZero was, in some ways, the philosophical opposite of the bet that Ilya Sutskever, Alec Radford, and the team at OpenAI were making in San Francisco.",
-   "score": 0.731,
+   "score": 0.733,
    "toHighlight": 2
   },
   {
@@ -3445,7 +3413,7 @@
    "cover": "covers/a-brief-history-of-intelligence.jpg",
    "color": "#8B6B2E",
    "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
-   "score": 0.719,
+   "score": 0.722,
    "toHighlight": 19
   },
   {
@@ -3455,7 +3423,7 @@
    "cover": "covers/the-gene.jpg",
    "color": "#2E5C45",
    "quote": "In 1990, writing about the Human Genome Project, the worm geneticist John Sulston wondered about the philosophical quandary raised by an intelligent organism that has “learned to read its own instructions.” But an infinitely deeper…",
-   "score": 0.689,
+   "score": 0.693,
    "toHighlight": 19
   }
  ]
