@@ -3426,5 +3426,37 @@
    "score": 0.693,
    "toHighlight": 19
   }
+ ],
+ "The Little Book of Stoic Quotes": [
+  {
+   "title": "The almanack of Naval Ravikant",
+   "slug": "the-almanack-of-naval-ravikant",
+   "author": "Eric Jorgenson",
+   "cover": "covers/the-almanack-of-naval-ravikant.jpg",
+   "color": "#8B6B2E",
+   "quote": "Happiness is being satisfied with what you have. Success comes from dissatisfaction. Choose.",
+   "score": 0.705,
+   "toHighlight": 11
+  },
+  {
+   "title": "Daily stoic",
+   "slug": "daily-stoic",
+   "author": "Ryan Holliday",
+   "cover": "covers/daily-stoic.jpg",
+   "color": "#3A5C8B",
+   "quote": "The point is not to wish for these adversities, but for the virtue that makes adversities bearable. We’d be crazy to want to face difficulty in life. But we’d be equally crazy to pretend that it isn’t going to happen.",
+   "score": 0.7,
+   "toHighlight": 12
+  },
+  {
+   "title": "The Obstacle is the way",
+   "slug": "the-obstacle-is-the-way",
+   "author": "Ryan Holliday",
+   "cover": "covers/the-obstacle-is-the-way.webp",
+   "color": "#6B4C9A",
+   "quote": "For all species other than us humans, things just are what they are. Our problem is that we’re always trying to figure out what things mean—why things are the way they are. As though the why matters.",
+   "score": 0.699,
+   "toHighlight": 4
+  }
  ]
 }
