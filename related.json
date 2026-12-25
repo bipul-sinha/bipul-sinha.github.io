@@ -1316,14 +1316,14 @@
    "toHighlight": 15
   },
   {
-   "title": "Build",
-   "slug": "build",
-   "author": "Tony Fadell",
-   "cover": "covers/build.jpg",
-   "color": "#8B6B2E",
-   "quote": "Not everyone on the team agreed with me. In those moments it’s your responsibility as a manager or a leader to explain that this isn’t a democracy, that this is an opinion-driven decision and you’re not going to reach the right choice by…",
-   "score": 0.689,
-   "toHighlight": 0
+   "title": "Sam Walton: Made In America",
+   "slug": "sam-walton-made-in-america",
+   "author": "Sam Walton",
+   "cover": "covers/sam-walton-made-in-america.jpg",
+   "color": "#4A3B6B",
+   "quote": "If you don’t zero in on your bureaucracy every so often, you will naturally build in layers. You never set out to add bureaucracy. You just get it. Period. Without even knowing it. So you always have to be looking to eliminate it.",
+   "score": 0.686,
+   "toHighlight": 12
   }
  ],
  "Working Backwards": [
@@ -1758,14 +1758,14 @@
    "toHighlight": 7
   },
   {
-   "title": "The Making of a Manager",
-   "slug": "the-making-of-a-manager",
-   "author": "Julie Zhuo",
-   "cover": "covers/the-making-of-a-manager.jpg",
-   "color": "#3A5C8B",
-   "quote": "Once, as I was describing the philosophy of always looking to put yourself out of a job, a report asked me: “Okay, but if you did delegate everything to others, doesn’t that mean you become overhead?",
-   "score": 0.662,
-   "toHighlight": 11
+   "title": "Sam Walton: Made In America",
+   "slug": "sam-walton-made-in-america",
+   "author": "Sam Walton",
+   "cover": "covers/sam-walton-made-in-america.jpg",
+   "color": "#4A3B6B",
+   "quote": "RULE 1: COMMIT to your business. Believe in it more than anybody else. RULE 2: SHARE your profits with all your associates, and treat them as partners. RULE 3: MOTIVATE your partners. Money and ownership alone aren’t enough.",
+   "score": 0.663,
+   "toHighlight": 15
   }
  ],
  "The Obstacle is the way": [
@@ -3457,6 +3457,38 @@
    "quote": "For all species other than us humans, things just are what they are. Our problem is that we’re always trying to figure out what things mean—why things are the way they are. As though the why matters.",
    "score": 0.699,
    "toHighlight": 4
+  }
+ ],
+ "Sam Walton: Made In America": [
+  {
+   "title": "Rework",
+   "slug": "rework",
+   "author": "David Hansson and Jason Fried",
+   "cover": "covers/rework.jpg",
+   "color": "#8B6B2E",
+   "quote": "Anyone who takes a “we’ll figure out how to profit in the future” attitude to business is being ridiculous.",
+   "score": 0.686,
+   "toHighlight": 4
+  },
+  {
+   "title": "Understanding Michael Porter",
+   "slug": "understanding-michael-porter",
+   "author": "Joan Magretta",
+   "cover": "covers/understanding-michael-porter.jpg",
+   "color": "#6B5A2E",
+   "quote": "Porter offers a more nuanced and complex view of what actually happens when companies compete to be the best.",
+   "score": 0.683,
+   "toHighlight": 4
+  },
+  {
+   "title": "Negotiation Genius",
+   "slug": "negotiation-genius",
+   "author": "Deepak Malhotra",
+   "cover": "covers/negotiation-genius.jpg",
+   "color": "#8B3A2E",
+   "quote": "As this experiment suggests, the way in which people value their own interests (in this case, their time) is open to influence.",
+   "score": 0.683,
+   "toHighlight": 14
   }
  ]
 }
