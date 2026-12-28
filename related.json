@@ -2342,6 +2342,16 @@
    "toHighlight": 5
   },
   {
+   "title": "If Anyone Builds It, Everyone Dies",
+   "slug": "if-anyone-builds-it-everyone-dies",
+   "author": "Eliezer Yudkowsky and Nate Soares",
+   "cover": "covers/if-anyone-builds-it-everyone-dies.jpg",
+   "color": "#6B5A2E",
+   "quote": "Humans can do things our ancestors never did, and which other animals cannot do, because of a quality sometimes named “intelligence.” Our genes did not wire most of our abilities into us; instead we observed, we tried, we remembered, we…",
+   "score": 0.736,
+   "toHighlight": 0
+  },
+  {
    "title": "The Selfish Gene",
    "slug": "the-selfish-gene",
    "author": "Richard Dawkins",
@@ -2350,16 +2360,6 @@
    "quote": "I am trying to build up the idea that animal behaviour, altruistic or selfish, is under the control of genes in only an indirect, but still very powerful, sense.",
    "score": 0.703,
    "toHighlight": 7
-  },
-  {
-   "title": "The Gene",
-   "slug": "the-gene",
-   "author": "Siddharth Mukherjee",
-   "cover": "covers/the-gene.jpg",
-   "color": "#2E5C45",
-   "quote": "In 1990, writing about the Human Genome Project, the worm geneticist John Sulston wondered about the philosophical quandary raised by an intelligent organism that has “learned to read its own instructions.” But an infinitely deeper…",
-   "score": 0.7,
-   "toHighlight": 19
   }
  ],
  "Good Energy": [
@@ -3343,6 +3343,16 @@
    "toHighlight": 11
   },
   {
+   "title": "If Anyone Builds It, Everyone Dies",
+   "slug": "if-anyone-builds-it-everyone-dies",
+   "author": "Eliezer Yudkowsky and Nate Soares",
+   "cover": "covers/if-anyone-builds-it-everyone-dies.jpg",
+   "color": "#6B5A2E",
+   "quote": "When we speak to engineers in the field, there’s two versions of this “superalignment” plan that they vacillate between, a weak version and a strong version.",
+   "score": 0.732,
+   "toHighlight": 9
+  },
+  {
    "title": "A brief history of intelligence",
    "slug": "a-brief-history-of-intelligence",
    "author": "Max Bennett",
@@ -3351,16 +3361,6 @@
    "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
    "score": 0.699,
    "toHighlight": 19
-  },
-  {
-   "title": "Messy Jobs",
-   "slug": "messy-jobs",
-   "author": "Luis Garcino, Jin Li and Yanhui Wu",
-   "cover": "covers/messy-jobs.png",
-   "color": "#6B4C9A",
-   "quote": "A recent experiment at Procter & Gamble, led by Raffaella Sadun and her coauthors at Harvard Business School, makes this point directly.",
-   "score": 0.703,
-   "toHighlight": 5
   }
  ],
  "Messy Jobs": [
@@ -3375,6 +3375,16 @@
    "toHighlight": 18
   },
   {
+   "title": "If Anyone Builds It, Everyone Dies",
+   "slug": "if-anyone-builds-it-everyone-dies",
+   "author": "Eliezer Yudkowsky and Nate Soares",
+   "cover": "covers/if-anyone-builds-it-everyone-dies.jpg",
+   "color": "#6B5A2E",
+   "quote": "When we speak to engineers in the field, there’s two versions of this “superalignment” plan that they vacillate between, a weak version and a strong version.",
+   "score": 0.714,
+   "toHighlight": 9
+  },
+  {
    "title": "The innovator's solution",
    "slug": "the-innovator-s-solution",
    "author": "Clay Christensen",
@@ -3383,16 +3393,6 @@
    "quote": "Disruption has a paralyzing effect on industry leaders. With resource allocation processes designed and perfected to support sustaining innovations, they are constitutionally unable to respond.",
    "score": 0.69,
    "toHighlight": 0
-  },
-  {
-   "title": "The Infinity machine",
-   "slug": "the-infinity-machine",
-   "author": "Sebastian Mallaby",
-   "cover": "covers/the-infinity-machine.jpg",
-   "color": "#8B6B2E",
-   "quote": "AI experts had long recognized that tasks that humans perform instantly and unthinkingly, such as recognizing an image, are hard to program, because humans are not conscious of the steps taken to accomplish them: This is known as Moravec’s…",
-   "score": 0.682,
-   "toHighlight": 9
   }
  ],
  "The Infinity machine": [
@@ -3417,14 +3417,14 @@
    "toHighlight": 19
   },
   {
-   "title": "The Gene",
-   "slug": "the-gene",
-   "author": "Siddharth Mukherjee",
-   "cover": "covers/the-gene.jpg",
-   "color": "#2E5C45",
-   "quote": "In 1990, writing about the Human Genome Project, the worm geneticist John Sulston wondered about the philosophical quandary raised by an intelligent organism that has “learned to read its own instructions.” But an infinitely deeper…",
-   "score": 0.693,
-   "toHighlight": 19
+   "title": "If Anyone Builds It, Everyone Dies",
+   "slug": "if-anyone-builds-it-everyone-dies",
+   "author": "Eliezer Yudkowsky and Nate Soares",
+   "cover": "covers/if-anyone-builds-it-everyone-dies.jpg",
+   "color": "#6B5A2E",
+   "quote": "When we speak to engineers in the field, there’s two versions of this “superalignment” plan that they vacillate between, a weak version and a strong version.",
+   "score": 0.732,
+   "toHighlight": 9
   }
  ],
  "The Little Book of Stoic Quotes": [
@@ -3489,6 +3489,38 @@
    "quote": "As this experiment suggests, the way in which people value their own interests (in this case, their time) is open to influence.",
    "score": 0.683,
    "toHighlight": 14
+  }
+ ],
+ "If Anyone Builds It, Everyone Dies": [
+  {
+   "title": "A brief history of intelligence",
+   "slug": "a-brief-history-of-intelligence",
+   "author": "Max Bennett",
+   "cover": "covers/a-brief-history-of-intelligence.jpg",
+   "color": "#8B6B2E",
+   "quote": "In his 2014 book Superintelligence: Paths, Dangers, Strategies, the philosopher Nick Bostrom poses a thought experiment.",
+   "score": 0.736,
+   "toHighlight": 19
+  },
+  {
+   "title": "The Infinity machine",
+   "slug": "the-infinity-machine",
+   "author": "Sebastian Mallaby",
+   "cover": "covers/the-infinity-machine.jpg",
+   "color": "#8B6B2E",
+   "quote": "This gets to the challenge that defines AI: the challenge of teaching a machine to navigate copious data.",
+   "score": 0.732,
+   "toHighlight": 2
+  },
+  {
+   "title": "The AGI Chronicles",
+   "slug": "the-agi-chronicles",
+   "author": "Kevin Roose",
+   "cover": "covers/the-agi-chronicles.jpg",
+   "color": "#3A5C8B",
+   "quote": "In 2024, the AI researcher Andrej Karpathy used the term jagged intelligence to describe the capabilities of today’s systems. What he meant was that AI systems could be astonishingly brilliant in some ways and astonishingly dumb in others.",
+   "score": 0.732,
+   "toHighlight": 20
   }
  ]
 }
