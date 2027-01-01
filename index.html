@@ -150,6 +150,21 @@
   .hl-row .hl-text figcaption{font-family:'Rubik',sans-serif;font-style:normal;font-size:13px;color:var(--muted);line-height:1.5}
 
   /* Similar highlights — shown at the bottom of a book's highlights (data from related.json) */
+  /* Email signup card (posts to a Google Form that writes to a sheet; see NL_* below) */
+  .nl-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:30px 32px;margin:36px 0;font-family:'Rubik',sans-serif;color:var(--ink)}
+  .nl-card h3{font-family:'Fraunces',serif;font-weight:600;font-size:26px;letter-spacing:-0.01em;line-height:1.2;margin:0 0 8px}
+  .nl-card p{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 20px;max-width:480px}
+  .nl-form{display:flex;gap:8px;margin:0}
+  .nl-form input[type=email]{flex:1;min-width:0;font:inherit;font-size:15px;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:11px 14px;background:#fff}
+  .nl-form input[type=email]:focus{outline:none;border-color:var(--accent)}
+  .nl-form button{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;background:#2F7D4F;color:#fff;border:0;border-radius:6px;padding:0 20px;height:44px;cursor:pointer}
+  .nl-form button:hover{background:#256340}
+  .nl-form button:focus-visible,.nl-form input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .nl-card .nl-consent{font-size:11px;line-height:1.45;color:var(--faint);margin:10px 0 0}
+  .nl-card .nl-ok{font-size:15px;color:var(--accent-ink);font-weight:500;margin:0}
+  @media (max-width:640px){.nl-card{padding:24px 22px}.nl-form{flex-direction:column}}
+
   .similar{max-width:1040px;margin:0 0 80px;padding-top:44px;border-top:1px solid var(--line)}
   .similar[hidden]{display:none}
   .similar-h{font-family:'Fraunces',serif;font-weight:600;font-size:30px;letter-spacing:-0.01em;margin:0 0 28px;line-height:1.15}
@@ -2177,7 +2192,7 @@ function renderHighlights(b){
   const isInline = h => INLINE_FIG.test(h.trim());
   let n = 0;
   // Inline figures keep an empty hidden row so .hl-row indices still match highlight indices.
-  el.innerHTML = hl.map((h,i)=>{
+  const parts = hl.map((h,i)=>{
     if(isInline(h) && i > 0) return '<div class="hl-row" hidden></div>';
     const figs = [];
     for(let j = i+1; j < hl.length && isInline(hl[j]); j++) figs.push(hl[j]);
@@ -2187,7 +2202,11 @@ function renderHighlights(b){
       <div class="hl-text">${formatWithInlineFigures(h, figs)}</div>
     </div>
   `;
-  }).join("");
+  });
+  // Signup card: after the 2nd highlight on longer books, and at the end of every page.
+  if (hl.length >= 4) parts.splice(2, 0, NL_CARD);
+  parts.push(NL_CARD);
+  el.innerHTML = parts.join("");
 }
 
 // Precomputed by scripts/build_related.py: { "<book title>": [ {title, slug, author, cover, color, quote}, ... ] }
@@ -2238,5 +2257,30 @@ fetch('/related.json', { cache: 'no-cache' })
 </script>
 
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<iframe name="nl-frame" title="Signup response" hidden></iframe>
+<script>
+// ---------- Email signup: posts to a Google Form whose responses land in a sheet ----------
+// Form: "Highlights newsletter signup". Field: "Email" (entry.1450982832).
+const NL_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLScwqTdTtABg_dYY6psgnFF7NdKGpf33RqhzpVr_AY4QBFERAA/formResponse';
+const NL_FIELD = 'entry.1450982832';
+const NL_CARD = `<section class="nl-card" aria-label="Email signup"><h3>Get new highlights by email</h3><p>A short email when I add a new book or a batch of highlights. No schedule, unsubscribe anytime.</p><form class="nl-form" action="${NL_ACTION}" method="POST" target="nl-frame"><input type="email" name="${NL_FIELD}" required placeholder="you@example.com" aria-label="Email address"><input type="text" name="website" class="nl-hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Subscribe</button></form><p class="nl-consent">Your email is only used for these notes. Unsubscribe anytime by replying to any email.</p></section>`;
+
+// Shelf: one card directly under the daily highlight banner, above the filters and grid.
+document.querySelector('#shelfView .daily-stage').insertAdjacentHTML('afterend', NL_CARD);
+
+document.addEventListener('submit', e => {
+  const form = e.target;
+  if (!form.classList || !form.classList.contains('nl-form')) return;
+  // Honeypot filled: a bot. Drop it silently.
+  if (form.querySelector('.nl-hp').value) { e.preventDefault(); return; }
+  // Let the browser POST to the hidden iframe, then swap in a thank-you.
+  setTimeout(() => {
+    const ok = document.createElement('p');
+    ok.className = 'nl-ok';
+    ok.textContent = "Thanks. You're on the list.";
+    form.replaceWith(ok);
+  }, 0);
+});
+</script>
 </body>
 </html>
